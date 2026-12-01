@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+uploads/  # 如果你不想把用户上传的文件传到git上
+data/     # 如果 data 里是本地生成的临时数据库
